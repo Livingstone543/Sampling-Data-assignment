@@ -1,0 +1,16 @@
+body{
+    font-family: cursive;
+    text-align: center;
+    background-color: aqua;
+    color: rgb(60, 84, 76);
+}
+h1{
+    font-size: 50px;
+    margin-top: 75px;
+}
+strong{
+    font-size: 25px;
+}
+h3{
+    font-size: 40px;
+}
